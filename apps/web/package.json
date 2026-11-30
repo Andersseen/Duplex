@@ -39,7 +39,7 @@
     "@angular/build": "^22.2.2",
     "@angular/compiler-cli": "^22.2.1",
     "@duplex/config": "workspace:*",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@testing-library/angular": "^19.5.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
